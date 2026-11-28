@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 According to a Gallup poll, most American pet owners obtain their cats by adopting strays.
+> 🐾 Cat paws act as tempetature regulators, shock absorbers, hunting and grooming tools, sensors, and more
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
