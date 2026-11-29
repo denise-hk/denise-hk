@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 Cat paws act as tempetature regulators, shock absorbers, hunting and grooming tools, sensors, and more
+> 🐾 A cat named Dusty, aged 1 7, living in Bonham, Texas, USA, gave birth to her 420th kitten on June 23, 1952.
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
