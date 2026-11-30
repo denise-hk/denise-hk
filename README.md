@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 A cat named Dusty, aged 1 7, living in Bonham, Texas, USA, gave birth to her 420th kitten on June 23, 1952.
+> 🐾 The Maine Coone is the only native American long haired breed.
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
