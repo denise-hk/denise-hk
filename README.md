@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 The Maine Coone is the only native American long haired breed.
+> 🐾 There are approximately 100 breeds of cat.
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
