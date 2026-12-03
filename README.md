@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 There are approximately 100 breeds of cat.
+> 🐾 A cat’s heart beats nearly twice as fast as a human heart, at 110 to 140 beats a minute.
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
