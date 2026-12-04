@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 A cat’s heart beats nearly twice as fast as a human heart, at 110 to 140 beats a minute.
+> 🐾 A cat's cerebral cortex contains about twice as many neurons as that of dogs. Cats have 300 million neurons, whereas dogs have about 160 million. See, cats rule, dogs drool!
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
