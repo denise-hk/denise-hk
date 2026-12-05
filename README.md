@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 A cat's cerebral cortex contains about twice as many neurons as that of dogs. Cats have 300 million neurons, whereas dogs have about 160 million. See, cats rule, dogs drool!
+> 🐾 A cat will tremble or shiver when it is in extreme pain.
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
