@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 A cat will tremble or shiver when it is in extreme pain.
+> 🐾 A cat's brain is more similar to a man's brain than that of a dog.
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
