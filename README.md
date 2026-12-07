@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 A cat's brain is more similar to a man's brain than that of a dog.
+> 🐾 When a cat chases its prey, it keeps its head level. Dogs and humans bob their heads up and down.
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
