@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 When a cat chases its prey, it keeps its head level. Dogs and humans bob their heads up and down.
+> 🐾 Tigers are excellent swimmers and do not avoid water.
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
