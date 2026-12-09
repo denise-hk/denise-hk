@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 Tigers are excellent swimmers and do not avoid water.
+> 🐾 A commemorative tower was built in Scotland for a cat named Towser, who caught nearly 30,000 mice in her lifetime.
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
