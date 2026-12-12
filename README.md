@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 Among many other diseases, cats can suffer from anorexia, senility, feline AIDS and acne.
+> 🐾 There are more than 500 million domestic cats in the world, with approximately 40 recognized breeds.
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
