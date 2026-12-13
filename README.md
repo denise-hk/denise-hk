@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 There are more than 500 million domestic cats in the world, with approximately 40 recognized breeds.
+> 🐾 A cat's normal pulse is 140-240 beats per minute, with an average of 195.
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
