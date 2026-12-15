@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 A cat's normal pulse is 140-240 beats per minute, with an average of 195.
+> 🐾 In Siam, the cat was so revered that one rode in a chariot at the head of a parade celebrating the new king.
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
