@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 In Siam, the cat was so revered that one rode in a chariot at the head of a parade celebrating the new king.
+> 🐾 Cats have supersonic hearing
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
