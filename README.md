@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 A female cat will be pregnant for approximately 9 weeks or between 62 and 65 days from conception to delivery.
+> 🐾 On average, a cat will sleep for 16 hours a day.
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
