@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 On average, a cat will sleep for 16 hours a day.
+> 🐾 Cats bury their feces to cover their trails from predators.
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
