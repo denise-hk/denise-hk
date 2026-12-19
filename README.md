@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 Cats bury their feces to cover their trails from predators.
+> 🐾 A cat will tremble or shiver when it is in extreme pain.
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
