@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 A cat will tremble or shiver when it is in extreme pain.
+> 🐾 Statistics indicate that animal lovers in recent years have shown a preference for cats over dogs!
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
