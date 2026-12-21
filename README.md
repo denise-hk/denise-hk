@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 Statistics indicate that animal lovers in recent years have shown a preference for cats over dogs!
+> 🐾 Cats make about 100 different sounds. Dogs make only about 10.
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
