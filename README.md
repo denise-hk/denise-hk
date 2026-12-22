@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 Cats make about 100 different sounds. Dogs make only about 10.
+> 🐾 A queen (female cat) can begin mating when she is between 5 and 9 months old.
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
