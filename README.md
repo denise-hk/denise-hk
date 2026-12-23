@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 A queen (female cat) can begin mating when she is between 5 and 9 months old.
+> 🐾 Cats spend nearly 1/3 of their waking hours cleaning themselves.
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
