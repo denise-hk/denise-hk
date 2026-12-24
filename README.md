@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 Cats spend nearly 1/3 of their waking hours cleaning themselves.
+> 🐾 Cats have supersonic hearing
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
