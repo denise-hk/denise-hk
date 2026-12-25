@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 Cats have supersonic hearing
+> 🐾 Long, muscular hind legs enable snow leopards to leap seven times their own body length in a single bound.
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
