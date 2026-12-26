@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 Long, muscular hind legs enable snow leopards to leap seven times their own body length in a single bound.
+> 🐾 Cats have 300 million neurons; dogs have about 160 million
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
