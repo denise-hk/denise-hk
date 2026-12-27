@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 Cats have 300 million neurons; dogs have about 160 million
+> 🐾 The Amur leopard is one of the most endangered animals in the world.
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
