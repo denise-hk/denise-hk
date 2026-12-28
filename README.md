@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 The Amur leopard is one of the most endangered animals in the world.
+> 🐾 The smallest wildcat today is the Black-footed cat. The females are less than 20 inches (50 cm) long and can weigh as little as 2.5 lbs (1.2 kg).
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
