@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 The smallest wildcat today is the Black-footed cat. The females are less than 20 inches (50 cm) long and can weigh as little as 2.5 lbs (1.2 kg).
+> 🐾 A cat can spend five or more hours a day grooming himself.
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
