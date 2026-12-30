@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 A cat can spend five or more hours a day grooming himself.
+> 🐾 Fossil records from two million years ago show evidence of jaguars.
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
