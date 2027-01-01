@@ -12,7 +12,7 @@ I'm Denise
 ### 🐈 Fun Fact
 
 <!-- CAT_FACT_START -->
-> 🐾 Perhaps the most famous comic cat is the Cheshire Cat in Lewis Carroll’s Alice in Wonderland. With the ability to disappear, this mysterious character embodies the magic and sorcery historically associated with cats.
+> 🐾 Unlike humans, cats are usually lefties. Studies indicate that their left paw is typically their dominant paw.
 <!-- CAT_FACT_END -->
 
 ## Languages & Tools
